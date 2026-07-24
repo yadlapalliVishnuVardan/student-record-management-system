@@ -1,18 +1,15 @@
-## Getting Started
+## Login
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+![Login](screenshots/login.png)
 
-## Folder Structure
+## Main Menu
 
-The workspace contains two folders by default, where:
+![Main Menu](screenshots/main-menu.png)
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## Add Student
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+![Add Student](screenshots/add-student.png)
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+## View Students
 
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+![View Students](screenshots/view-students.png)
